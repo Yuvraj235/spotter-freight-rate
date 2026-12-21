@@ -1,0 +1,8 @@
+# Assessment data belongs to Spotter; place the files in data/ locally (see README)
+data/*.csv
+# Re-created by the scripts
+models/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
